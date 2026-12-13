@@ -69,3 +69,4 @@ Save patches to a dedicated preset folder and use the built-in browser tags so t
 Tal J 8 is a product of Tal Software. Windows and VST are trademarks of their respective owners. Features and behavior may differ between plugin versions and host applications.
 
 <!-- m:d20eb88ec6 -->
+
